@@ -1,0 +1,14 @@
+class QuizQuestion{
+  const QuizQuestion(this.text,this.answers);
+  final String text;
+  final List<String> answers;
+
+  //shuffle() change the original content
+  //So copy the list to another using List.of() then shuffle ,
+
+  List<String> getShuffledAnswers(){
+    final shuffledList=List.of(answers);
+    shuffledList.shuffle();
+    return shuffledList;
+  }
+}
